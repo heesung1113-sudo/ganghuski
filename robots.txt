@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://heesung1113-sudo.github.io/ganghuski/sitemap.xml
+User-agent: OAI-SearchBot
+Allow: /
+
+Sitemap: https://ganghuski.com/sitemap.xml
